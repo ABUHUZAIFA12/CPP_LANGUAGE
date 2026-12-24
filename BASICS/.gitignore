@@ -10,3 +10,4 @@
 !*.hpp
 !.gitignore
 !*.md
+!*.json
