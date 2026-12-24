@@ -1,3 +1,13 @@
-.exe
-.o
-.obj
+# Pehle sab kuch ignore karo
+*
+
+# Folders ko scan karne ki permission do
+!*/
+
+# Sirf apni source aur config files allow karo
+!*.cpp
+!*.h
+!*.hpp
+!.gitignore
+!*.md
+!*.json
