@@ -2,7 +2,10 @@
 #include <iostream>
 using namespace std;
 int main(){
-    float radius = 7;
+    cout<<"Enter Radius of the Circle: ";
+    float radius;
+    cin>>radius;
     float area = 3.141592*radius*radius;
-    cout<<area<<endl;
+    cout<<"Area of the Circle: ";
+    cout<<area<<endl;   
 }
