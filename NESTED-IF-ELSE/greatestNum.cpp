@@ -10,7 +10,12 @@ int main() {
     cout<<"Enter Third Number:";
     cin>>c;
 
-    if(a>=b && a>=c) cout<<a<<" is Largest"<<endl;
-    else if(b>=a && b>=c) cout<<b<<" is Largest"<<endl;
-    else cout<<c<<" is Largest"<<endl;
+    if(a>=b){
+        if(a>=c)cout<<a<<" is Largest"<<endl;
+        else cout<<c<<" is Largest"<<endl;
+    }
+    else{
+        if(b>=c) cout<<b<<" is Largest"<<endl;
+        else cout<<c<<" is Largest"<<endl;
+}
 }
