@@ -9,6 +9,6 @@ int main() {
     //     cout<<i*2<<endl;
     // }
     for(int i=2; i<=50;i+=2){
-        cout<<i<<endl;
+        cout<<i*2<<endl;
     }
 }
