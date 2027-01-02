@@ -4,9 +4,9 @@ using namespace std;
 int main() {
     int arr[] = {5,4,45,46,57,89,98,76};
     int n = sizeof(arr)/4;
-    int target = 99;
+    int target = 45;
     bool flag = false; //False means element not present.....
-    for(int i=0; i<=n-1; i++){
+    for(int i=0; i<n; i++){
         if(arr[i] == target) {
             flag = true; //this means Element prensen in the array.......
             break;
