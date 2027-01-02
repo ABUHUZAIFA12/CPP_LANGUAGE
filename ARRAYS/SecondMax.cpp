@@ -9,8 +9,12 @@ int main() {
     for(int i=0; i<n; i++){
         if(arr[i]>mx) mx =arr[i];
     }
+    // for(int i=0; i<n; i++){
+    //     if(arr[i]>smx && arr[i] != mx) smx =arr[i];
+    // }
     for(int i=0; i<n; i++){
-        if(arr[i]>smx && arr[i] != mx) smx =arr[i];
+        if(arr[i] == mx) continue;
+        if(arr[i]>smx) smx =arr[i];
     }
     cout<<mx<<" "<<smx<<endl;
 }
